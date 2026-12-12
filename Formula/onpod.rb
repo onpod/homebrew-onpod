@@ -9,28 +9,28 @@
 class Onpod < Formula
   desc "onpod CLI — 한 줄로 끝나는 자율주행 GPU·CPU 인프라"
   homepage "https://onpod.ai"
-  version "0.7.200"
+  version "0.7.201"
   license "Proprietary"
 
   on_macos do
     on_arm do
-      url "https://github.com/onpod/homebrew-onpod/releases/download/v0.7.200/onpod-darwin-arm64"
-      sha256 "9141b02e3079e2277311dbd7ea21c3f88d120d372d587f2a1527500fd6a111b6"
+      url "https://github.com/onpod/homebrew-onpod/releases/download/v0.7.201/onpod-darwin-arm64"
+      sha256 "90281ac2429ea6f64df2796097f656c77fb5dd36fc24cc8e65e0092e9435dbbf"
     end
     on_intel do
-      url "https://github.com/onpod/homebrew-onpod/releases/download/v0.7.200/onpod-darwin-amd64"
-      sha256 "c73285b17432189f15a33b196931d045ff31d7988387637bd3fff8b39dd2d4af"
+      url "https://github.com/onpod/homebrew-onpod/releases/download/v0.7.201/onpod-darwin-amd64"
+      sha256 "40b12cc973ff5b12a80b08622fe4ac695d9e75fabc7a07ceddac2e0f85f16fea"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/onpod/homebrew-onpod/releases/download/v0.7.200/onpod-linux-arm64"
-      sha256 "ad673a8d869004c5b6354fb4e0fcd5cdd3d63957c4e16f8f6cb87d8674627592"
+      url "https://github.com/onpod/homebrew-onpod/releases/download/v0.7.201/onpod-linux-arm64"
+      sha256 "ce6fe148117df5689d91a5bf5374ab9021b61b89b282100546a60b3410fb5e0f"
     end
     on_intel do
-      url "https://github.com/onpod/homebrew-onpod/releases/download/v0.7.200/onpod-linux-amd64"
-      sha256 "46fa82aee341d2cd53c6191b12dc731727bda1ff9bcb799cb6e162c6be862959"
+      url "https://github.com/onpod/homebrew-onpod/releases/download/v0.7.201/onpod-linux-amd64"
+      sha256 "5ea1d246d52fdc885d944868d1617ab84dc305550bf1d0f39ec40c08334df05b"
     end
   end
 
